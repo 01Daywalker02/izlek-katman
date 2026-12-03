@@ -1,0 +1,30 @@
+TARİHİ ALANLAR · BİLGİ KATMANLARI · KAYNAKLAR VE LİSANSLAR
+(3 Aralık 2026)
+
+Bu klasördeki iki dosya, Tarihi Alanlar haritasında açılıp kapatılabilen bilgi katmanlarıdır. Tarama
+sonuçlarına, süzgeçlere ve hiçbir puana girmezler. Bilinen yerler yalnız bilgi ve koruma içindir.
+Arkeolojik ve sit alanlarında izinsiz kazı, sondaj ve dedektör kullanımı 2863 sayılı Kanun'a göre suçtur.
+
+1) roma_yollari_tr.json · Roma yolları
+   Kaynak : Itiner-e: A High-Resolution Dataset of Roads of the Roman Empire (static version 2024)
+            Zenodo, https://doi.org/10.5281/zenodo.17122148 (yazarlar ve kaynakça kayıt sayfasındadır)
+   Lisans : Creative Commons Atıf 4.0 (CC BY 4.0)
+   İşlem  : EPSG:3395'ten enlem–boylama çevrildi; Türkiye sınırıyla (Natural Earth 10 m, kamu malı) kırpıldı;
+            yaklaşık 50 m sadeleştirildi; koordinatlar 4 ondalık (yaklaşık 11 m). Yol adları özgün haliyle.
+   Not    : Türkiye'deki yolların yaklaşık %5,5'i kaynakta "kesin", geri kalanı "tahmini" ya da
+            "varsayımsal güzergâh" olarak işaretlidir. Çizgi arazideki yolun kesin yeri değildir.
+
+2) antik_yerler_tr.json · Antik yer adları
+   Kaynak : Pleiades: A Gazetteer of Past Places, https://pleiades.stoa.org (günlük döküm, 3 Aralık 2026)
+   Lisans : Creative Commons Atıf (CC BY)
+   İşlem  : Türkiye sınırı içindeki yerler. Konumu başka bir yere dayanan ya da konumu olmayan yerler,
+            yalnız mezar, tümülüs, mezarlık ya da buluntu yeri türündeki kayıtlar ve adında mezar geçen
+            kayıtlar alınmadı. Türler ve dönemler Türkçeye çevrildi. Kaynaktaki İngilizce betimleyici adlar
+            da Türkçeye çevrildi (ör. Xanthos Tiyatrosu, Bafa Gölü, Adsız köprü); yer, kişi ve tanrı adları
+            kaynaktaki yazımıyla kaldı. Özgün ad, açılır penceredeki "kayıt" bağlantısıyla Pleiades'te görülür.
+            Konumu kaynakta "yaklaşık" olan yerler haritada içi boş halkayla gösterilir.
+
+Girdi dosyalarının SHA-256 özetleri (indirildikleri gibi):
+   itinere_roads.geojson               4f8f5cf99f387bab2c509b1bf50143e9a3117691e316f2f46a9bb1d3d4b1cc34
+   pleiades-places-latest.csv.gz       d85335935ba93c3e7eac8a76970b746523bf79b04f6a0d0560039cb64f8f8e1f
+   ne_10m_admin_0_countries.zip        ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6
