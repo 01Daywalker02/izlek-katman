@@ -1,11 +1,11 @@
 TARİHİ ALANLAR · BİLGİ KATMANLARI · KAYNAKLAR VE LİSANSLAR
-(3 Aralık 2026)
+(3 Aralık 2026; antik darphaneler 6 Aralık 2026)
 
-Bu klasördeki iki dosya, Tarihi Alanlar haritasında açılıp kapatılabilen bilgi katmanlarıdır. Tarama
+Bu klasördeki üç veri dosyası, Tarihi Alanlar haritasında açılıp kapatılabilen bilgi katmanlarıdır. Tarama
 sonuçlarına, süzgeçlere ve hiçbir puana girmezler. Bilinen yerler yalnız bilgi ve koruma içindir.
 Arkeolojik ve sit alanlarında izinsiz kazı, sondaj ve dedektör kullanımı 2863 sayılı Kanun'a göre suçtur.
 
-1) roma_yollari_tr.json · Roma yolları
+1) roma_yollari_tr-b30c0de93e0d.json · Roma yolları
    Kaynak : Itiner-e: A High-Resolution Dataset of Roads of the Roman Empire (static version 2024)
             Zenodo, https://doi.org/10.5281/zenodo.17122148 (yazarlar ve kaynakça kayıt sayfasındadır)
    Lisans : Creative Commons Atıf 4.0 (CC BY 4.0)
@@ -14,7 +14,7 @@ Arkeolojik ve sit alanlarında izinsiz kazı, sondaj ve dedektör kullanımı 28
    Not    : Türkiye'deki yolların yaklaşık %5,5'i kaynakta "kesin", geri kalanı "tahmini" ya da
             "varsayımsal güzergâh" olarak işaretlidir. Çizgi arazideki yolun kesin yeri değildir.
 
-2) antik_yerler_tr.json · Antik yer adları
+2) antik_yerler_tr-3c2886a4e580.json · Antik yer adları
    Kaynak : Pleiades: A Gazetteer of Past Places, https://pleiades.stoa.org (günlük döküm, 3 Aralık 2026)
    Lisans : Creative Commons Atıf (CC BY)
    İşlem  : Türkiye sınırı içindeki yerler. Konumu başka bir yere dayanan ya da konumu olmayan yerler,
@@ -24,7 +24,39 @@ Arkeolojik ve sit alanlarında izinsiz kazı, sondaj ve dedektör kullanımı 28
             kaynaktaki yazımıyla kaldı. Özgün ad, açılır penceredeki "kayıt" bağlantısıyla Pleiades'te görülür.
             Konumu kaynakta "yaklaşık" olan yerler haritada içi boş halkayla gösterilir.
 
+3) antik_darphaneler_tr-412d775e32b9.json · Antik darphaneler
+   Kaynak : Nomisma.org, https://nomisma.org (darphane kayıtları ve https://nomisma.org/query sorgu noktası, 6 Aralık 2026)
+   Lisans : Creative Commons Atıf 3.0 (CC BY 3.0); Nomisma.org sayfalarında aksi belirtilmedikçe bu lisans geçerlidir
+   Sayılar: Sikke türü sayıları ve tarih aralıkları, Nomisma'nın sorgu noktasındaki açık kataloglardan sayılarak
+            çıkarıldı: OCRE, CRRO, PELLA, SCO, PCO, AGCO (https://numismatics.org), Corpus Nummorum
+            (https://www.corpus-nummorum.eu) ve IRIS (https://greekcoinage.org/iris). Bu kataloglardan tür
+            betimlemesi, görsel ya da başka içerik alınmadı; yalnız sayı ve en erken ile en geç yıl alındı.
+   İşlem  : Türkiye sınırı içindeki (Natural Earth 10 m; kıyıya yaklaşık 2 km'den yakın olup başka ülkeye daha
+            yakın olmayanlar dahil) 526 darphane alındı; aynı konumdakiler (aynı kentin başka adları ya da
+            dönemleri) tek işarette toplandı: 485 işaret. Konum Nomisma'nındır ve Pleiades'teki eşiyle
+            karşılaştırıldı: 416 darphanede iki kaynak 5 km içinde uyumlu, 53 darphanede uyuşmuyor, 57 darphanede
+            Pleiades eşi yok ya da konumsuz (bu ikisi haritada içi boş kare). Zeugma'nın Nomisma kaydında enlem ve
+            boylam yer değiştirmişti; Pleiades kaydına göre düzeltildi. Bugünkü il, Natural Earth 10 m il
+            sınırlarından bulundu (sınıra yakın yerlerde yanılabilir). Bölge adları Türkçeye çevrildi; İngilizce
+            betimleme içeren 24 ad çevrildi (ör. Caesarea (Kapadokya), Tarsus (kent atölyesi)); öteki adlar
+            kaynaktaki yazımıyla kaldı.
+   Not    : Darphane, sikkenin basıldığı yerdir; buluntu yeri değildir. Sayılar yalnız bu kataloglardakilerdir ve
+            eksiktir (ör. Roma eyalet sikkeleri bu kataloglarda yoktur); tarih aralığı da yalnız bu kataloglardaki
+            türlerindir. Darphaneler sıralanmaz, puanlanmaz; fiyat, müzayede ve buluntu bilgisi yoktur.
+
 Girdi dosyalarının SHA-256 özetleri (indirildikleri gibi):
    itinere_roads.geojson               4f8f5cf99f387bab2c509b1bf50143e9a3117691e316f2f46a9bb1d3d4b1cc34
    pleiades-places-latest.csv.gz       d85335935ba93c3e7eac8a76970b746523bf79b04f6a0d0560039cb64f8f8e1f
    ne_10m_admin_0_countries.zip        ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6
+   nomisma_q1_darphaneler.json         4bf3f1bbbe4e3bff0e8595e8a252e80e43091a2d8252072641d4baac25ac3d32
+   nomisma_q2_eslesme_bolge.json       651a23e6ff1e6144777e27068d3a7473c82b7478f0ae64826da3e0b1c622e9a5
+   nomisma_q3_00.json                  5df718d29b4be1d93f9ab7d659995ea5f4256e22a82ae66ee2dd65e61795797d
+   nomisma_q3_01.json                  e8f1e08a33fec8865028fa3402690bf53827ad85f8a9b8d54fb2c650ae3050ed
+   nomisma_q3_02.json                  15dce63985649b271020aa279de0e3debeb29cf7184edc5386a8ef99e3920152
+   nomisma_q3_03.json                  e3c63e163977c5d361bb5e3df48c0e9f79c4e25b9d01032183c51e1b189d9b86
+   nomisma_q3_04.json                  4f589373553989a41e18d522ddaa9aaef76c9a1f719b15a9c1475ac41735cf0a
+   nomisma_q3_05.json                  f59d0733d7f13c5eb34790f23d3ba9baa2c222edfde61ca31011a1f341ae4d6d
+   nomisma_q3_06.json                  1bcaa496aafb1f600d2a3497f93ee0a4933c27a2ab0f6c6a1d1a2507b3f0504a
+   nomisma_q3_07.json                  0bb894e4d6a74a3d7594b2628dd43d4098ea7cb24f0c74408cc14269342c9a48
+   nomisma_q3_08.json                  13b121a4bbbfccc98ada2664e0e8d9995c744b6c5aecbab4f32bd2fc2f3a95aa
+   ne_10m_admin_1_states_provinces.zip efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05
