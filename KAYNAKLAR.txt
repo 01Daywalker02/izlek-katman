@@ -92,3 +92,72 @@ Ova, yamaç, dağ ayrımı: 3 km çevredeki yükseklik farkı (yüzde 5 ile 95 a
 arası yamaç ve tepelik. Yükseklik: Mapzen açık yükseklik karoları (SRTM ve ötekiler). Kaynakta yazan bir bilgi değildir.
 
 Eksik: Bu liste Türkiye'deki bütün tarihi yerleri içermez. Tescilli sit alanlarının çoğu açık veri olarak yayımlanmaz.
+
+
+TARİHİ YERLER, GENİŞLETİLMİŞ (22 Aralık 2026, sayfa 1.8.0) · her dosya kendi lisansıyla. 4 ve 5 numaralı dosyalar 1.7 sürümleri içindir.
+Dosyalar yalnız kullanıcının ekranında bir araya gelir. Uygarlık yalnız kaynakta yazıyorsa ya da dönem adının kendisiyse
+(Hitit, Roma, Osmanlı gibi) yazılır; yer adından ya da bölgeden tahmin edilmez.
+
+6) tarihi_yerler_osm_tr-b60a4765d37a.json
+   Türkiye'deki tarihi yerler, tür, dönem, uygarlık: 7.395 yer
+   Kaynak : © OpenStreetMap katkıcıları, https://www.openstreetmap.org/copyright
+   Lisans : ODbL 1.0
+
+7) tarihi_yerler_pleiades_tr-0e88fa11fe31.json
+   Antik yerler: 2.606 yer
+   Kaynak : Pleiades, https://pleiades.stoa.org
+   Lisans : CC BY
+
+8) tarihi_yerler_dare_tr-13177ac8c418.json
+   Roma dönemi yerleri: 2.275 yer
+   Kaynak : Digital Atlas of the Roman Empire (Johan Åhlfeldt), https://github.com/johaahlf/dare
+   Lisans : Apache 2.0
+
+9) tarihi_yerler_oteki_tr-fc06a72315db.json
+   Öteki açık kaynaklar: 676 yer
+   Kaynak : Syriaca.org; C-Turkey; Rough Cilicia Survey (Open Context); al-Ṯurayyā
+   Lisans : CC BY / CC0 (kayıtta yazılı)
+
+10) tarihi_ek_osm_tr-acb1980a76b9.json
+   Eski olduğu doğrulanmamış kayıtlar: 3.656
+   Kaynak : © OpenStreetMap katkıcıları
+   Lisans : ODbL 1.0
+
+11) tarihi_ek_overture_tr-9a015cada02f.json
+   Eski olduğu doğrulanmamış kayıtlar: 1.263
+   Kaynak : Overture Maps Foundation, https://overturemaps.org
+   Lisans : CDLA-Permissive 2.0 / Apache 2.0
+
+12) tarihi_sinirlar_osm_tr-67c67e65b2cb.json
+   Tarihi yerlerin kaynakta çizilmiş alanları: 1.785
+   Kaynak : © OpenStreetMap katkıcıları
+   Lisans : ODbL 1.0
+
+13) tarihi_yollar_osm_tr-e9ee1a3b0990.json
+   Eski yollar: 33 parça
+   Kaynak : © OpenStreetMap katkıcıları
+   Lisans : ODbL 1.0
+
+14) tarihi_yollar_erken_islam_tr-40d5b628ddf5.json
+   9-10. yüzyıl yolları (şematik): 78 parça
+   Kaynak : al-Ṯurayyā, https://github.com/althurayya/althurayya.github.io
+   Lisans : CC BY 4.0
+
+15) iskender_yolu_tr-042b6afa109e.json
+   Büyük İskender'in Anadolu yolu: 36 durak
+   Kaynak : Konumlar Pleiades; sıra ve notlar Arrianos, İskender'in Seferi 1-2
+   Lisans : CC BY
+
+Ayrıntı
+- OpenStreetMap: dünya dosyası planet-261214.osm.pbf (14 Aralık 2026). Türetilmiş dosyalar ODbL 1.0 ile paylaşılır.
+- DARE: Copyright Johan Åhlfeldt, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0 . Kayıtlar Türkiye'ye
+  göre seçildi, türleri ve dönemleri Türkçeye çevrildi (değiştirilmiştir).
+- Syriaca.org: The Syriac Gazetteer, http://syriaca.org/geo , CC BY. "Süryani" bilgisi: yer bu kaynakta Süryanilikle ilişkilidir.
+- C-Turkey: Türkiye karbon-14 tarihleri veri tabanı, https://doi.org/10.5334/joad.213 , CC0 1.0. Konumlar kaynaktaki gibi.
+- Rough Cilicia Archaeological Survey (N. Rauh), Open Context, https://doi.org/10.6078/M7X0656S , CC BY 4.0.
+- al-Ṯurayyā Project (M. Romanov, M. Seydi; G. Cornu'nun atlasından), CC BY 4.0. Yol çizgileri şematiktir.
+- Overture Maps: Meta, Foursquare ve Microsoft kaynaklı yer kayıtları, sürüm 2026-12-16. Yalnız türbe, kilise, kale, köprü gibi
+  yapılar; mezar, tümülüs, höyük ve nekropoller bilerek alınmadı.
+- "Eski olduğu doğrulanmamış" dosyalar: kaynakta tarihi olduğu ya da yaşı yazmayan kayıtlardır; sayfada kapalı gelir.
+- Alan çizgileri OpenStreetMap'te çizilmiş alanlardır; tescilli sit alanı sınırı değildir.
+- İskender'in yolu: duraklar arasındaki çizgi yaklaşıktır; tartışmalı parçalar veride işaretlidir.

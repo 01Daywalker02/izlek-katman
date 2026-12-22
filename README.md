@@ -11,6 +11,16 @@ denetler ve telefonda saklar. Bilgisayar programında aynı veri programla gelir
 | `antik_darphaneler_tr-412d775e32b9.json` | Türkiye'deki antik darphaneler: 526 darphane, 485 işaret (sikkenin basıldığı yer; buluntu yeri değildir) | Nomisma.org, https://nomisma.org | CC BY 3.0 |
 | `tarihi_yerler_osm_tr-5c0fe6f3c726.json` | Türkiye'deki tarihi yerler (höyük, nekropol, antik kent, kale, kilise, köprü ve ötekiler): 7.284 yer | © OpenStreetMap katkıcıları, https://www.openstreetmap.org/copyright | ODbL 1.0 |
 | `tarihi_yerler_pleiades_tr-d4f2c070daa9.json` | Türkiye'deki antik yerler, tür ve dönemleriyle: 2.464 yer | Pleiades, https://pleiades.stoa.org | CC BY |
+| `tarihi_yerler_osm_tr-b60a4765d37a.json` | Türkiye'deki tarihi yerler, tür, dönem, uygarlık: 7.395 yer (1.8.0) | © OpenStreetMap katkıcıları, https://www.openstreetmap.org/copyright | ODbL 1.0 |
+| `tarihi_yerler_pleiades_tr-0e88fa11fe31.json` | Antik yerler: 2.606 yer (1.8.0) | Pleiades, https://pleiades.stoa.org | CC BY |
+| `tarihi_yerler_dare_tr-13177ac8c418.json` | Roma dönemi yerleri: 2.275 yer (1.8.0) | Digital Atlas of the Roman Empire (Johan Åhlfeldt), https://github.com/johaahlf/dare | Apache 2.0 |
+| `tarihi_yerler_oteki_tr-fc06a72315db.json` | Öteki açık kaynaklar: 676 yer (1.8.0) | Syriaca.org; C-Turkey; Rough Cilicia Survey (Open Context); al-Ṯurayyā | CC BY / CC0 (kayıtta yazılı) |
+| `tarihi_ek_osm_tr-acb1980a76b9.json` | Eski olduğu doğrulanmamış kayıtlar: 3.656 (1.8.0) | © OpenStreetMap katkıcıları | ODbL 1.0 |
+| `tarihi_ek_overture_tr-9a015cada02f.json` | Eski olduğu doğrulanmamış kayıtlar: 1.263 (1.8.0) | Overture Maps Foundation, https://overturemaps.org | CDLA-Permissive 2.0 / Apache 2.0 |
+| `tarihi_sinirlar_osm_tr-67c67e65b2cb.json` | Tarihi yerlerin kaynakta çizilmiş alanları: 1.785 (1.8.0) | © OpenStreetMap katkıcıları | ODbL 1.0 |
+| `tarihi_yollar_osm_tr-e9ee1a3b0990.json` | Eski yollar: 33 parça (1.8.0) | © OpenStreetMap katkıcıları | ODbL 1.0 |
+| `tarihi_yollar_erken_islam_tr-40d5b628ddf5.json` | 9-10. yüzyıl yolları (şematik): 78 parça (1.8.0) | al-Ṯurayyā, https://github.com/althurayya/althurayya.github.io | CC BY 4.0 |
+| `iskender_yolu_tr-042b6afa109e.json` | Büyük İskender'in Anadolu yolu: 36 durak (1.8.0) | Konumlar Pleiades; sıra ve notlar Arrianos, İskender'in Seferi 1-2 | CC BY |
 
 Dosya adının sonundaki 12 karakter, dosyanın SHA-256 özetinin başıdır. Veri değişirse yeni adla eklenir; eski dosyalar
 silinmez, eski telefon sayfaları çalışmayı sürdürür.
