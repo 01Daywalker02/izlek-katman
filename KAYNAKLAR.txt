@@ -60,3 +60,35 @@ Girdi dosyalarının SHA-256 özetleri (indirildikleri gibi):
    nomisma_q3_07.json                  0bb894e4d6a74a3d7594b2628dd43d4098ea7cb24f0c74408cc14269342c9a48
    nomisma_q3_08.json                  13b121a4bbbfccc98ada2664e0e8d9995c744b6c5aecbab4f32bd2fc2f3a95aa
    ne_10m_admin_1_states_provinces.zip efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05
+
+
+TARİHİ YERLER (22 Aralık 2026) · iki ayrı dosya, iki ayrı lisans
+
+4) tarihi_yerler_osm_tr-5c0fe6f3c726.json · Tarihi yerler, OpenStreetMap
+   Kaynak : © OpenStreetMap katkıcıları; OSM'nin resmî dünya dosyası planet-261214.osm.pbf (14 Aralık 2026),
+            https://registry.opendata.aws/osm/ üzerinden
+   Lisans : Open Database License 1.0 (ODbL), https://opendatacommons.org/licenses/odbl/1-0/
+            Bu dosya OSM verisinden türetilmiş bir veri tabanıdır ve aynı lisansla (ODbL 1.0) paylaşılır.
+   İşlem  : Tarihi etiketi olan kayıtlar (historic, archaeological_site, heritage, kilise yapıları) alındı; il ve ülke
+            sınırı OSM kaynaklı il sınırlarından (Overture Maps 2026-12-16) bulundu. Türler ve dönemler Türkçeye
+            çevrildi. Aynı yerin üst üste kayıtları birleştirildi (aynı ad ve yakınlık, aynı Vikiveri kimliği, üst üste
+            adsız parçalar). Konum kaynaktaki konumdur; çizgi ve alanlarda orta nokta. 7.284 yer kaldı.
+   Dönem  : Yalnız kaynakta yazan dönem ya da tarih kullanıldı. Yazmıyorsa ama yerin adında dönem geçiyorsa (ör. "Roma
+            Köprüsü") bu ayrıca işaretlidir. İkisi de yoksa "dönemi bilinmiyor".
+   Alınmayan: 1923 ve sonrası; anma levhaları, savaş araçları, korugan ve siperler; eski olduğu yazmayan mezar, anıt ve
+            kiliseler; adı, türü ve dönemi yazmayan harabeler (çoğu yeni terk edilmiş ev ve köy: 3.514 kayıt).
+   Adlar  : Kaynaktaki İngilizce betimleyici adlar Türkçeye çevrildi (ör. Temple of Athena: Athena Tapınağı); Latin harfli
+            adı olmayan kayıtlar adsız gösterilir. Özgün ad kayıt bağlantısındadır.
+   Pleiades eşi bulunan kayıtlarda Pleiades kimliği yazılıdır (333 yer).
+
+5) tarihi_yerler_pleiades_tr-d4f2c070daa9.json · Tarihi yerler, Pleiades
+   Kaynak : Pleiades: A Gazetteer of Past Places, https://pleiades.stoa.org (2 numaradaki dosya; mezar, tümülüs ve
+            mezarlık kayıtları https://github.com/isawnyu/pleiades.datasets içindeki yayımlanmış sürümden)
+   Lisans : Creative Commons Atıf (CC BY)
+   İşlem  : Bölge, dağ, ırmak, eyalet ve yol adları alınmadı (2 numaralı katmanda durur). Buluntu yeri kayıtları ve
+            konumu bilinmeyen mezar kayıtları alınmadı. "Yeni ve Yakın Çağ" bilgisi dönem sayılmadı. 2.464 yer.
+
+Ova, yamaç, dağ ayrımı: 3 km çevredeki yükseklik farkı (yüzde 5 ile 95 arası) 100 m'den azsa ova, 300 m'den çoksa dağ,
+arası yamaç ve tepelik. Yükseklik: Mapzen açık yükseklik karoları (SRTM ve ötekiler). Kaynakta yazan bir bilgi değildir.
+
+Eksik: Bu liste Türkiye'deki bütün tarihi yerleri içermez. Tescilli sit alanlarının çoğu açık veri olarak yayımlanmaz.
