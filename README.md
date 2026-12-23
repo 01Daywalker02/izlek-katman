@@ -21,6 +21,12 @@ denetler ve telefonda saklar. Bilgisayar programında aynı veri programla gelir
 | `tarihi_yollar_osm_tr-e9ee1a3b0990.json` | Eski yollar: 33 parça (1.8.0) | © OpenStreetMap katkıcıları | ODbL 1.0 |
 | `tarihi_yollar_erken_islam_tr-40d5b628ddf5.json` | 9-10. yüzyıl yolları (şematik): 78 parça (1.8.0) | al-Ṯurayyā, https://github.com/althurayya/althurayya.github.io | CC BY 4.0 |
 | `iskender_yolu_tr-042b6afa109e.json` | Büyük İskender'in Anadolu yolu: 36 durak (1.8.0) | Konumlar Pleiades; sıra ve notlar Arrianos, İskender'in Seferi 1-2 | CC BY |
+| `tarihi_yerler_osm_tr-e6840f0387ad.json` | Türkiye'deki tarihi yerler, tür, dönem, uygarlık: 7.391 kayıt (1.9.0, düzeltilmiş) | © OpenStreetMap katkıcıları, https://www.openstreetmap.org/copyright | ODbL 1.0 |
+| `tarihi_yerler_pleiades_tr-dc11935b2c31.json` | Antik yerler: 2.588 kayıt (1.9.0, düzeltilmiş) | Pleiades, https://pleiades.stoa.org | CC BY |
+| `tarihi_yerler_dare_tr-0b86434ebd17.json` | Roma dönemi yerleri: 2.275 kayıt (1.9.0, düzeltilmiş) | Digital Atlas of the Roman Empire (Johan Åhlfeldt), https://github.com/johaahlf/dare | Apache 2.0 |
+| `tarihi_yerler_oteki_tr-48356a6649c6.json` | Öteki açık kaynaklar: 676 kayıt (1.9.0, düzeltilmiş) | Syriaca.org; C-Turkey; Rough Cilicia Survey (Open Context); al-Ṯurayyā | CC BY / CC0 (kayıtta yazılı) |
+| `tarihi_ek_osm_tr-689798bbca74.json` | Eski olduğu doğrulanmamış kayıtlar: 3.654 kayıt (1.9.0, düzeltilmiş) | © OpenStreetMap katkıcıları | ODbL 1.0 |
+| `tarihi_ek_overture_tr-5f11d2ab4ce0.json` | Eski olduğu doğrulanmamış kayıtlar: 1.260 kayıt (1.9.0, düzeltilmiş) | Overture Maps Foundation, https://overturemaps.org | CDLA-Permissive 2.0 / Apache 2.0 |
 
 Dosya adının sonundaki 12 karakter, dosyanın SHA-256 özetinin başıdır. Veri değişirse yeni adla eklenir; eski dosyalar
 silinmez, eski telefon sayfaları çalışmayı sürdürür.

@@ -161,3 +161,33 @@ Ayrıntı
 - "Eski olduğu doğrulanmamış" dosyalar: kaynakta tarihi olduğu ya da yaşı yazmayan kayıtlardır; sayfada kapalı gelir.
 - Alan çizgileri OpenStreetMap'te çizilmiş alanlardır; tescilli sit alanı sınırı değildir.
 - İskender'in yolu: duraklar arasındaki çizgi yaklaşıktır; tartışmalı parçalar veride işaretlidir.
+
+EK: 1.9.0 DENETİMİNDE YENİLENEN DOSYALAR (22 Aralık 2026)
+Kaynaklar, sürümleri ve lisansları yukarıdakilerle aynıdır; yalnız kayıtlar düzeltildi. Eski dosyalar depoda kalır.
+
+- tarihi_yerler_osm_tr-e6840f0387ad.json
+  Türkiye'deki tarihi yerler, tür, dönem, uygarlık: 7.391 kayıt. Kaynak: © OpenStreetMap katkıcıları, https://www.openstreetmap.org/copyright. Lisans: ODbL 1.0
+
+- tarihi_yerler_pleiades_tr-dc11935b2c31.json
+  Antik yerler: 2.588 kayıt. Kaynak: Pleiades, https://pleiades.stoa.org. Lisans: CC BY
+
+- tarihi_yerler_dare_tr-0b86434ebd17.json
+  Roma dönemi yerleri: 2.275 kayıt. Kaynak: Digital Atlas of the Roman Empire (Johan Åhlfeldt), https://github.com/johaahlf/dare. Lisans: Apache 2.0
+
+- tarihi_yerler_oteki_tr-48356a6649c6.json
+  Öteki açık kaynaklar: 676 kayıt. Kaynak: Syriaca.org; C-Turkey; Rough Cilicia Survey (Open Context); al-Ṯurayyā. Lisans: CC BY / CC0 (kayıtta yazılı)
+
+- tarihi_ek_osm_tr-689798bbca74.json
+  Eski olduğu doğrulanmamış kayıtlar: 3.654 kayıt. Kaynak: © OpenStreetMap katkıcıları. Lisans: ODbL 1.0
+
+- tarihi_ek_overture_tr-5f11d2ab4ce0.json
+  Eski olduğu doğrulanmamış kayıtlar: 1.260 kayıt. Kaynak: Overture Maps Foundation, https://overturemaps.org. Lisans: CDLA-Permissive 2.0 / Apache 2.0
+
+Yapılan değişiklikler (kaynaktaki bilgi değişmedi, Türkçe karşılığı ve yerleşimi düzeltildi):
+- İl: Overture idari sınırlarıyla yeniden bulundu; 171 kayıtta düzeldi.
+- Aynı yerin ikinci kaydı: 185 kayıt, asıl kayda bağlandı (e alanı); bilgisi kaybolmadı.
+- Tür: adında açıkça yazan türe göre 101 kayıtta düzeldi (ör. adı "... Hamamı" olan yer hamam).
+- Ad: 600 kayıtta yabancı sözcük, işaret ve yazım yanlışı düzeldi. Bugün kurum olarak kullanılan eski yapılar "Eski yapı, bugün ..." diye yazıldı.
+- ua alanı: uygarlık yalnız yerin adında geçiyorsa (189 kayıt); sayfada "yalnız yerin adından" diye gösterilir.
+- q alanı: 1 adın yazılışı bilim insanlarınca tamamlanmış, 2 adın bu yere ait olduğu kesin değil.
+- 27 kayıt çıkarıldı: kaynakta konumu bilinmeyenler, kaynağın geri çektikleri, dağ, bölge, ırmak ve halk adları, yeni yapılar.
